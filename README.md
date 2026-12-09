@@ -9,3 +9,5 @@ The tutorial walks through how to:
 - Create a mind map, infographic, and slide deck from the same source.
 
 A Google account and web browser are sufficient to get started. No installation, API key, or R packages are needed to follow the tutorial.
+
+[Open the step-by-step Gemini Notebook tutorial](Gemini_Notebook_Tutorial.Rmd)
