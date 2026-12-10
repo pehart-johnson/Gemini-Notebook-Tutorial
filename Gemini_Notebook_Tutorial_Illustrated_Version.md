@@ -9,7 +9,7 @@ output:
 editor_options:
   chunk_output_type: console
 ---
-**Using Gemini Notebook**
+# Using Gemini Notebook
 
 A simple literature-review tutorial
 
