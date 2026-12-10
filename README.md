@@ -10,4 +10,4 @@ The tutorial walks through how to:
 
 A Google account and web browser are sufficient to get started. No installation, API key, or R packages are needed to follow the tutorial.
 
-[Open the step-by-step Illustrated Gemini Notebook tutorial]([Gemini_Notebook_Tutorial.Rmd](https://github.com/pehart-johnson/Gemini-Notebook-Tutorial/blob/main/Gemini_Notebook_Tutorial_Illustrated_Version.md))
+[Open the step-by-step Illustrated Gemini Notebook tutorial](Gemini_Notebook_Tutorial_Illustrated_Version.md)
